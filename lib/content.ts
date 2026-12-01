@@ -33,6 +33,7 @@ export type Project = {
   status: string
   tags: readonly string[]
   href: string
+  secondaryLink?: { label: string; href: string }
   image: string
   imageAlt: string
 }
@@ -47,6 +48,10 @@ export const PROJECTS: readonly Project[] = [
     status: "Live",
     tags: ["Cloud Storage", "UI/UX", "File Sharing"],
     href: "https://storage-app-theta.vercel.app/",
+    secondaryLink: {
+      label: "Figma page",
+      href: "https://www.figma.com/design/kMlJvwTI8s9Gj2dy7tQN61/Untitled?node-id=2009-1268",
+    },
     image: "/assets/projects/drive-thumbnail.png",
     imageAlt:
       "StoreIt file manager UI showing a dashboard of uploaded PDFs, images, and spreadsheets with search, sharing controls, and a storage usage overview.",
@@ -73,6 +78,7 @@ export const PROJECTS: readonly Project[] = [
     status: "Live",
     tags: ["Finance", "Automation", "Reconciliation", "Forecasting"],
     href: "https://reconcilation-model.vercel.app/",
+    secondaryLink: { label: "Winner post", href: "https://lnkd.in/p/gfCRXve2" },
     image: "/assets/projects/finance-thumbnail.png",
     imageAlt:
       "Finance dashboard showing matched and unmatched transactions across bank, payment, and invoice records alongside a cash flow forecast chart.",
@@ -86,6 +92,10 @@ export const PROJECTS: readonly Project[] = [
     status: "Live",
     tags: ["Movie Discovery", "Product UX", "Search"],
     href: "https://movie-app-seven-pied-69.vercel.app/",
+    secondaryLink: {
+      label: "Figma page",
+      href: "https://www.figma.com/design/kMlJvwTI8s9Gj2dy7tQN61/Untitled?node-id=2009-9074",
+    },
     image: "/assets/projects/movie-thumbnail.png",
     imageAlt:
       "MovieVault UI showing a grid of trending movie posters with a search bar and language, year, and rating filters.",
@@ -100,6 +110,10 @@ export const PROJECTS: readonly Project[] = [
     status: "Live",
     tags: ["UI/UX", "Figma", "Design"],
     href: "https://ncc.iitr.ac.in/",
+    secondaryLink: {
+      label: "Figma page",
+      href: "https://www.figma.com/design/kMlJvwTI8s9Gj2dy7tQN61/Untitled?node-id=0-1",
+    },
     image: "/assets/projects/ncc-thumbnail.png",
     imageAlt:
       "Document intelligence UI extracting structured fields from an invoice, with a review queue and confidence indicators.",

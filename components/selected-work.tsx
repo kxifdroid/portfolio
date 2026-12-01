@@ -74,6 +74,9 @@ function ProjectCard({
   isActive: boolean
   reduceMotion: boolean | null
 }): React.ReactElement {
+  const links = [{ label: "View", href: project.href }]
+  if (project.secondaryLink) links.push(project.secondaryLink)
+
   return (
     <motion.div
       aria-hidden={!isActive}
@@ -149,18 +152,24 @@ function ProjectCard({
             </div>
 
             <div className="mt-auto flex items-center justify-between gap-3 border-t border-hairline-soft pt-5">
-              <Link
-                href={project.href}
-                tabIndex={isActive ? undefined : -1}
-                className="group/link inline-flex items-center gap-2 border-b border-transparent pb-0.5 text-sm font-medium text-ink transition-[gap,border-color] hover:gap-3 hover:border-ink"
-              >
-                View
-                <ArrowUpRightIcon
-                  size={14}
-                  weight="bold"
-                  className="transition-transform group-hover/link:translate-x-0.5"
-                />
-              </Link>
+              <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+                {links.map(({ label, href }) => (
+                  <Link
+                    key={href}
+                    href={href}
+                    tabIndex={isActive ? undefined : -1}
+                    className="group/link inline-flex items-center gap-2 border-b border-transparent pb-0.5 text-sm font-medium whitespace-nowrap text-ink transition-[gap,border-color] hover:gap-3 hover:border-ink"
+                  >
+                    {label}
+                    <ArrowUpRightIcon
+                      size={14}
+                      weight="bold"
+                      aria-hidden
+                      className="transition-transform group-hover/link:translate-x-0.5"
+                    />
+                  </Link>
+                ))}
+              </div>
 
               <span className="font-mono text-[11px] tracking-[0.08em] text-muted-ink">
                 {project.status}
