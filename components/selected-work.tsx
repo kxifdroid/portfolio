@@ -113,13 +113,27 @@ function ProjectCard({
         <div className="relative z-10 grid h-full grid-cols-1 md:grid-cols-2">
           {/* Square media stacked on top below md; fills the left half at md+. */}
           <div className="relative aspect-square overflow-hidden border-b border-hairline md:border-r md:border-b-0">
-            <Image
-              src={project.image}
-              alt={project.imageAlt}
-              fill
-              sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
-              className="object-cover"
-            />
+            {project.imageFrame === "pastel" ? (
+              <div className="absolute inset-0 grid place-items-center bg-[radial-gradient(ellipse_at_top_right,#f9c3cf,transparent_69%),radial-gradient(ellipse_at_bottom_left,#b0c8ee,transparent_71%),linear-gradient(140deg,#d3a1c4,#f3a1bd_47%,#c8a6ca)]">
+                <div className="relative aspect-[16/7] w-[88%] overflow-hidden rounded-[5%]">
+                  <Image
+                    src={project.image}
+                    alt={project.imageAlt}
+                    fill
+                    sizes="(min-width: 1024px) 30vw, (min-width: 768px) 44vw, 88vw"
+                    className="object-cover"
+                  />
+                </div>
+              </div>
+            ) : (
+              <Image
+                src={project.image}
+                alt={project.imageAlt}
+                fill
+                sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+                className="object-cover"
+              />
+            )}
           </div>
 
           <div className="flex flex-col p-6 sm:p-7">

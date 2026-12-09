@@ -36,6 +36,7 @@ export type Project = {
   secondaryLink?: { label: string; href: string }
   image: string
   imageAlt: string
+  imageFrame?: "pastel"
 }
 
 export const PROJECTS: readonly Project[] = [
@@ -95,16 +96,18 @@ export const PROJECTS: readonly Project[] = [
 
   {
     index: "05",
-    title: "NCC IIT Roorkee UI/UX",
+    title: "Answerglint: AI Search Visibility Dashboard",
     description:
-      "Designed UI of NCC IIT Roorkee Website improving visual identity and UX. Added new sections including FAQs and Blogs, and restructured team layout for better clarity.",
-    year: "2024",
+      "See how a brand shows up in AI answers. Generate buyer questions from a website, run them in batches, and compare brand and competitor mentions. Open the saved answers to see which sources were cited.",
+    year: "2026",
     status: "Live",
-    tags: ["UI/UX", "Figma", "Design"],
-    href: "https://ncc.iitr.ac.in/",
-    image: "/assets/projects/ncc-thumbnail.png",
+    tags: ["AI Search", "Brand Analytics", "Full-stack"],
+    href: "https://answerglint.vercel.app/",
+    secondaryLink: { label: "GitHub", href: "https://github.com/kxifdroid/answerglint" },
+    image: "/assets/projects/answerglint-dashboard.jpg",
+    imageFrame: "pastel",
     imageAlt:
-      "Document intelligence UI extracting structured fields from an invoice, with a review queue and confidence indicators.",
+      "Answerglint dashboard showing citation totals and provider performance for the Apple demo brand.",
   },
 ]
 
