@@ -109,6 +109,19 @@ export const PROJECTS: readonly Project[] = [
     imageAlt:
       "Answerglint dashboard showing citation totals and provider performance for the Apple demo brand.",
   },
+  {
+    index: "06",
+    title: "SketchRoom: Real-Time Collaborative Whiteboard",
+    description:
+      "A shared canvas for up to 12 people with synchronized drawing, live cursors, and chat. Invite friends with a link or room code, add text and images, and export the board as a PNG.",
+    year: "2026",
+    status: "Live",
+    tags: ["Next.js", "TypeScript", "Socket.IO", "HTML Canvas"],
+    href: "https://skechroom.onrender.com/",
+    image: "/assets/projects/sketchroom-thumbnail.png",
+    imageAlt:
+      "SketchRoom mockup showing a dark grid canvas, a three-step diagram, and two collaborators' cursors.",
+  },
 ]
 
 // --- Capabilities ---------------------------------------------------------
